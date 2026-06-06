@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yas9s\\source\\repos\\Send_Recv_MPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45A11122-B7A7-4725-85B4-2740C1E75063}|Send_Recv_MPI\\Send_Recv_MPI.vcxproj|C:\\Users\\yas9s\\source\\repos\\Send_Recv_MPI\\Send_Recv_MPI\\Send_Recv_MPI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{45A11122-B7A7-4725-85B4-2740C1E75063}|Send_Recv_MPI\\Send_Recv_MPI.vcxproj|solutionrelative:Send_Recv_MPI\\Send_Recv_MPI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Send_Recv_MPI.cpp",
+              "DocumentMoniker": "C:\\Users\\yas9s\\source\\repos\\Send_Recv_MPI\\Send_Recv_MPI\\Send_Recv_MPI.cpp",
+              "RelativeDocumentMoniker": "Send_Recv_MPI\\Send_Recv_MPI.cpp",
+              "ToolTip": "C:\\Users\\yas9s\\source\\repos\\Send_Recv_MPI\\Send_Recv_MPI\\Send_Recv_MPI.cpp",
+              "RelativeToolTip": "Send_Recv_MPI\\Send_Recv_MPI.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-06T16:59:32.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

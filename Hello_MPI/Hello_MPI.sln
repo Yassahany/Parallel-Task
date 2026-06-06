@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Hello_MPI", "Hello_MPI\Hello_MPI.vcxproj", "{0EBCED51-DA1E-4AC3-98F9-91B964B56103}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Debug|x64.ActiveCfg = Debug|x64
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Debug|x64.Build.0 = Debug|x64
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Debug|x86.ActiveCfg = Debug|Win32
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Debug|x86.Build.0 = Debug|Win32
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Release|x64.ActiveCfg = Release|x64
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Release|x64.Build.0 = Release|x64
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Release|x86.ActiveCfg = Release|Win32
+		{0EBCED51-DA1E-4AC3-98F9-91B964B56103}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD1F18E4-4484-431E-A311-5C82D23904E9}
+	EndGlobalSection
+EndGlobal
